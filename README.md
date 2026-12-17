@@ -1,5 +1,26 @@
 # Display Plus Sub Unit — M5Stack CoreS3
 
+<a name="donate"></a>
+
+## 寄付・サポート
+
+このプロジェクトが役に立った方からの寄付を受け付けています（任意です）。日本国内の方は PayPay で送れます。
+
+- PayPay アプリで「送る」→ 送金先の検索で PayPay ID **`xcygnus7641`** を入力して送金してください。
+
+使っていただくだけでも大歓迎です。開発の継続の励みになります。
+
+### サポートチャット（LINE オープンチャット）
+
+質問・不具合報告・情報交換は、LINE オープンチャット「**のんちゃんの Display Plus**」へどうぞ。
+
+- 参加リンク: **[のんちゃんの Display Plus に参加する](https://line.me/ti/g2/EJobyvhnVlSOtJZX2fo8GJFk9t2NbvoTp83M6g?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)**
+- または下の QR を LINE の QR リーダーで読み取ってください（画像をクリックでも開けます）。
+
+<a href="https://line.me/ti/g2/EJobyvhnVlSOtJZX2fo8GJFk9t2NbvoTp83M6g?utm_source=invitation&utm_medium=link_copy&utm_campaign=default"><img src="docs/line_openchat_qr.png" width="240" alt="LINE オープンチャット のんちゃんの Display Plus に参加する"></a>
+
+## これは何？
+
 M5Stack Tab5 用の BLUETTI コントローラー「[Display Plus](https://github.com/xcygnus764/Bluetti-Tab5)」の**子機**です。
 CoreS3 を Tab5 の USB-A につなぐと、CoreS3 の Bluetooth を使って、Tab5 が扱える号機を増やせます。
 
