@@ -24,7 +24,7 @@
 M5Stack Tab5 用の BLUETTI コントローラー「[Display Plus](https://github.com/xcygnus764/Bluetti-Tab5)」の**子機**です。
 CoreS3 を Tab5 の USB-A につなぐと、CoreS3 の Bluetooth を使って、Tab5 が扱える号機を増やせます。
 
-> **試作段階です。** 対応する Tab5 側のプログラムは、まだ公開版に入っていません。
+> **試作段階です。** Tab5 側は検証版（beta）の 2026-12-17.231521 以降が対応しています。公開版（release）は、まだ対応していません。
 
 | | 同時接続の上限 |
 |---|---|
