@@ -28,16 +28,24 @@ CoreS3 を Tab5 の USB-A につなぐと、CoreS3 の Bluetooth を使って、
 
 > CoreS3 に入っている今のプログラムと設定は消えます。
 
-**VS Code ＋ PlatformIO**
+### かんたん（Windows、開発環境は不要）
 
-1. このリポジトリを開く
-2. CoreS3 を PC につなぎ、Upload
+1. **[Sub_Unit.exe をダウンロード](https://github.com/xcygnus764/Display_Plus_Sub_Unit_CoreS3/raw/main/Sub_Unit.exe)** する（版：v3）
+2. CoreS3 を USB ケーブルで PC につなぐ
+3. `Sub_Unit.exe` を開き、CoreS3 の COM ポートを選んで書き込む
 
-**EasyLoader Packer など**
+- 「Windows によって PC が保護されました」と出たら、「詳細情報」→「実行」を押します（署名のない個人製ソフトのためです）。
+- COM ポートが出ないときは、CoreS3 のリセットボタンを緑の LED がつくまで約 3 秒長押ししてから、もう一度試してください。
 
-ビルドすると、フォルダーの直下に `display-plus-cores3-subunit-merged.bin` ができます。これ 1 つを **アドレス 0x0** に書き込んでください（ESP32-S3）。
+### 開発者向け（VS Code ＋ PlatformIO）
 
-書き込んだら PC から外し、CoreS3 の USB-C を Tab5 の USB-A につなぎます。
+このリポジトリを開き、CoreS3 を PC につないで Upload します。
+
+ビルドすると、フォルダーの直下に `display-plus-cores3-subunit-merged.bin` もできます。EasyLoader Packer などでは、これ 1 つを **アドレス 0x0** に書き込んでください（ESP32-S3）。
+
+### 書き込んだら
+
+PC から外し、CoreS3 の USB-C を Tab5 の USB-A につなぎます。
 
 ## 画面の見方
 
